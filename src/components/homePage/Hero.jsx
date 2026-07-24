@@ -222,13 +222,13 @@ const Hero = () => {
           className="flex justify-center"
         >
 
-          <div className="relative w-[350px] h-[350px] md:w-[420px] md:h-[420px]">
+          <div className="relative w-87.5 h-87.5 md:w-110 md:h-110">
 
             {/* GLOW */}
             <div className="
             absolute
             inset-0
-            bg-gradient-to-tr
+            bg-linear-to-tr
             from-blue-500
             via-purple-500
             to-pink-500

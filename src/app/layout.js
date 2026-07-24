@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Mahdi Hasan",
-  description: "Full Stack Developer",
+  description: "Full Stack Web Developer",
 };
 
 
