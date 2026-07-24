@@ -52,6 +52,22 @@ export const projects = [
     image: [
       "https://i.ibb.co/hw8kGRQ/Screenshot-2026-07-24-112626.png",
       "https://i.ibb.co/99L4czmW/Screenshot-2026-07-24-112715.png",
+      "https://i.ibb.co.com/60Grgsyf/86-1x-shots-so.png",
+      "https://i.ibb.co.com/B27PCh9g/257-1x-shots-so.png",
+      "https://i.ibb.co.com/23v6tBzb/761-1x-shots-so.png",
+      "https://i.ibb.co.com/YCP20cv/950-1x-shots-so.png",
+      "https://i.ibb.co.com/fBNKzQs/Screenshot-2026-07-04-151238-Copy-Copy-Copy.png",
+      "https://i.ibb.co.com/hxgZ7qJk/Screenshot-2026-07-04-151543-Copy-2.png",
+      "https://i.ibb.co.com/mCrBPv8w/Screenshot-2026-07-04-152839.png",
+      "https://i.ibb.co.com/zVnnwZ6w/Screenshot-2026-07-04-152932-Copy.png",
+      "https://i.ibb.co.com/DDzYmMVx/Screenshot-2026-07-04-152955.png",
+      "https://i.ibb.co.com/GQP41Qpj/Screenshot-2026-07-04-153028.png",
+      "https://i.ibb.co.com/fdR2WLSQ/Screenshot-2026-07-04-153137.png",
+      "https://i.ibb.co.com/k2GRKP4B/Screenshot-2026-07-04-153227.png",
+      "https://i.ibb.co.com/BHP9gHkJ/Screenshot-2026-07-04-153845.png",
+      "https://i.ibb.co.com/9H6fLJXY/Screenshot-2026-07-04-154040.png",
+      "https://i.ibb.co.com/mpYQ8K3/Screenshot-2026-07-04-154130.png",
+      "https://i.ibb.co.com/3yXdgKgs/Screenshot-2026-07-04-154324.png",
     ],
 
     featured: true,
@@ -93,7 +109,17 @@ export const projects = [
 
     title: "RecipeNest",
 
-    image: "/projects/recipe-nest.png",
+    image: [
+      "https://i.ibb.co.com/SwbJRJmM/Screenshot-2026-07-24-155458.png",
+      "https://i.ibb.co.com/fYmpMKWT/Screenshot-2026-07-24-155518.png",
+      "https://i.ibb.co.com/pjjZHG3m/Screenshot-2026-07-24-160810.png",
+      "https://i.ibb.co.com/C5St239g/Screenshot-2026-07-24-160857.png",
+      "https://i.ibb.co.com/nMzFNQcd/Screenshot-2026-07-24-160921.png",
+      "https://i.ibb.co.com/GvMH1JWX/Screenshot-2026-07-24-161006.png",
+      "https://i.ibb.co.com/dHctQcr/Screenshot-2026-07-24-161124.png",
+      "https://i.ibb.co.com/spp8Xf5f/Screenshot-2026-07-24-161308.png",
+      "https://i.ibb.co.com/hJFHSF2t/Screenshot-2026-07-24-161335.png",
+    ],
 
     featured: true,
 
@@ -133,7 +159,22 @@ export const projects = [
 
     title: "StudyNook",
 
-    image: "/projects/studynook.png",
+    image: [
+      "https://i.ibb.co/JWV7TcZq/Screenshot-2026-06-17-082047-Copy.png",
+      "https://i.ibb.co.com/67Zh5Dw4/Screenshot-2026-06-17-082106-Copy.png",
+      "https://i.ibb.co.com/8Lk2j36j/Screenshot-2026-06-17-082151-Copy.png",
+      "https://i.ibb.co.com/LdQ2r6SG/Screenshot-2026-06-17-082208-Copy.png",
+      "https://i.ibb.co.com/PZsy7qVY/Screenshot-2026-06-17-082218-Copy.png",
+      "https://i.ibb.co.com/PGf5C6ch/Screenshot-2026-06-17-082328.png",
+      "https://i.ibb.co.com/63Z0QZR/Screenshot-2026-06-17-082348-Copy.png",
+      "https://i.ibb.co.com/63Z0QZR/Screenshot-2026-06-17-082348-Copy.png",
+      "https://i.ibb.co.com/23gPTKQL/Screenshot-2026-06-17-082358.png",
+      "https://i.ibb.co.com/YFnCzYHm/Screenshot-2026-06-17-082509.png",
+      "https://i.ibb.co.com/HLRFtxwH/Screenshot-2026-06-17-082600.png",
+      "https://i.ibb.co.com/67xKfv8z/Screenshot-2026-06-17-082635.png",
+      "https://i.ibb.co.com/8D3P8c34/Screenshot-2026-06-17-082651.png",
+      "https://i.ibb.co.com/gZ5V8kT4/Screenshot-2026-06-17-082714.png",
+    ],
 
     featured: true,
 
@@ -172,28 +213,31 @@ export const projects = [
 
     title: "Book Hive",
 
-    image: ["/projects/book-hive.png"],
+    image: [
+      "https://i.ibb.co/LdGqgYhg/Screenshot-2026-07-24-164150.png",
+      "https://i.ibb.co/M5sVMcft/Screenshot-2026-07-24-164213.png",
+      "https://i.ibb.co/LhvHGCBG/Screenshot-2026-07-24-164345.png",
+    ],
 
     featured: false,
 
-    category: "Full Stack",
+    category: "Frontend",
 
     year: "2025",
 
     shortDescription:
       "A modern online library platform where users can discover, borrow, and manage books through secure authentication and an intuitive interface.",
 
-    tech: ["Next.js", "MongoDB", "Better Auth"],
+    tech: ["Next.js"],
 
     live: "https://assignment-8-book-hive.vercel.app",
 
     github: "https://github.com/mahdihasanprogrammer/assignment-8-book-hive",
 
     description:
-      "Book Hive is a full-stack online library management platform that enables users to browse, search, and borrow books seamlessly. It includes secure authentication, category filtering, membership features, reviews, and personalized dashboards, providing an enjoyable reading experience across all devices.",
+      "Book Hive is a Frontend online library management platform that enables users to browse, search, and borrow books seamlessly. It includes  category filtering, membership features, reviews, providing an enjoyable reading experience across all devices.",
 
     challenges: [
-      "Implemented secure authentication using Better Auth.",
       "Designed a book borrowing workflow with availability management.",
       "Built category filtering and search functionality.",
       "Maintained responsive layouts for every device.",
@@ -212,7 +256,11 @@ export const projects = [
 
     title: "Dragon News",
 
-    image: "/projects/dragon-news.png",
+    image: [
+      "https://i.ibb.co.com/ZpCVGnT3/Screenshot-2026-07-24-165519.png",
+      "https://i.ibb.co.com/KxZqnkfb/Screenshot-2026-07-24-165455.png",
+      "https://i.ibb.co.com/8440BpJp/Screenshot-2026-07-24-165616.png",
+    ],
 
     featured: false,
 
@@ -252,7 +300,11 @@ export const projects = [
 
     title: "KeenKeeper",
 
-    image: "/projects/keenkeeper.png",
+    image: [
+      "https://i.ibb.co.com/hJMSYB8K/Screenshot-2026-07-24-174739.png",
+      "https://i.ibb.co.com/V08kB6PW/Screenshot-2026-07-24-174759.png",
+      "https://i.ibb.co.com/hRHyP69g/Screenshot-2026-07-24-174840.png",
+    ],
 
     featured: false,
 
@@ -292,7 +344,12 @@ export const projects = [
 
     title: "Book Vibe",
 
-    image: "/projects/book-vibe.png",
+    image: [
+      "https://i.ibb.co.com/B5NMhdYD/Screenshot-2026-07-24-175356.png",
+      "https://i.ibb.co.com/Lh5bgLMp/Screenshot-2026-07-24-175435.png",
+      "https://i.ibb.co.com/DDd1Lcpd/Screenshot-2026-07-24-175449.png",
+      "https://i.ibb.co.com/CpPk4XH3/Screenshot-2026-07-24-175552.png",
+    ],
 
     featured: false,
 
@@ -331,7 +388,13 @@ export const projects = [
 
     title: "Hero IO App Store",
 
-    image: "/projects/heroio.png",
+    image: [
+      "https://i.ibb.co/j9mb4MWy/Screenshot-2026-07-24-175941.png",
+      "https://i.ibb.co/TBs0x8m9/Screenshot-2026-07-24-180005.png",
+      "https://i.ibb.co/xK500Lrh/Screenshot-2026-07-24-180045.png",
+      "https://i.ibb.co/kghcbPvP/Screenshot-2026-07-24-180103.png",
+      "https://i.ibb.co/XxCtyp08/Screenshot-2026-07-24-180112.png",
+    ],
 
     featured: false,
 
@@ -371,7 +434,11 @@ export const projects = [
 
     title: "DigiTools Platform",
 
-    image: "/projects/digitools.png",
+    image: [
+      "https://i.ibb.co/JRLkcytN/Screenshot-2026-07-24-180520.png",
+      "https://i.ibb.co/chwG7NQD/Screenshot-2026-07-24-180614.png",
+      "https://i.ibb.co/xKX0cbTZ/Screenshot-2026-07-24-180632.png",
+    ],
 
     featured: false,
 

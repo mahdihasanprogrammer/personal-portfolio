@@ -45,7 +45,7 @@ const Projects = () => {
 
         {/* GRID */}
 
-        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-7">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
 
           {featuredProjects.map((project) => (
 
