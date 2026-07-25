@@ -6,9 +6,10 @@ import Projects from "@/components/homePage/Project";
 import Skills from "@/components/homePage/Skills";
 
 
-export default function Home() {
+export default async function Home () {
+  await new Promise((resolve) => setTimeout(resolve, 2000));
   return (
- <div>
+ <div className="min-h-screen">
  <Hero/>
  <About/>
  <Skills/>

@@ -1,88 +1,80 @@
 @import "tailwindcss";
-
-html{
-  scroll-behavior:smooth;
+@keyframes shimmer {
+  100% {
+    transform: translateX(250%);
+  }
 }
 
-body{
-  background:
-  radial-gradient(circle at top left,#1e3a8a22,transparent 30%),
-  radial-gradient(circle at bottom right,#7c3aed22,transparent 30%),
-  #020617;
+html {
+  scroll-behavior: smooth;
+}
 
-  color:white;
-  overflow-x:hidden;
-  font-family:Arial, Helvetica, sans-serif;
+body {
+  background:
+    radial-gradient(circle at top left, #1e3a8a22, transparent 30%),
+    radial-gradient(circle at bottom right, #7c3aed22, transparent 30%), #020617;
+
+  color: white;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 /* Glass Effect */
-.glass{
-  background:rgba(255,255,255,0.05);
+.glass {
+  background: rgba(255, 255, 255, 0.05);
 
-  backdrop-filter:blur(18px);
+  backdrop-filter: blur(18px);
 
-  border:1px solid rgba(255,255,255,0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
 
-  box-shadow:
-  0 8px 32px rgba(0,0,0,0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
 /* Navbar Glow */
-.nav-glow{
-  box-shadow:
-  0 0 30px rgba(59,130,246,0.15);
+.nav-glow {
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.15);
 }
 
 /* Gradient Text */
-.gradient-text{
-  background:linear-gradient(
-    to right,
-    #60a5fa,
-    #8b5cf6
-  );
+.gradient-text {
+  background: linear-gradient(to right, #60a5fa, #8b5cf6);
 
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Section Padding */
-.section-padding{
+.section-padding {
   @apply px-6 md:px-20 py-24;
 }
 
 /* Button Gradient */
-.btn-gradient{
-  background:
-  linear-gradient(
-    to right,
-    #3b82f6,
-    #6366f1,
-    #8b5cf6
-  );
+.btn-gradient {
+  background: linear-gradient(to right, #3b82f6, #6366f1, #8b5cf6);
 }
 
 /* Animated Background Blur */
-.blur-circle{
-  position:absolute;
-  border-radius:999px;
-  filter:blur(120px);
-  z-index:-1;
+.blur-circle {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(120px);
+  z-index: -1;
 }
 
 /* Scrollbar */
-::-webkit-scrollbar{
-  width:10px;
+::-webkit-scrollbar {
+  width: 10px;
 }
 
-::-webkit-scrollbar-track{
-  background:#020617;
+::-webkit-scrollbar-track {
+  background: #020617;
 }
 
-::-webkit-scrollbar-thumb{
-  background:#1e293b;
-  border-radius:999px;
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 999px;
 }
 
-::-webkit-scrollbar-thumb:hover{
-  background:#334155;
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
 }
