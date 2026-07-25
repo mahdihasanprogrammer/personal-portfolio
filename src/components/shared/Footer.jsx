@@ -115,7 +115,7 @@ const Footer = () => {
             ">
 
               <Link
-                href="#about"
+                href="/#about"
 
                 className="
                 text-gray-400
@@ -131,7 +131,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="#skills"
+                href="/#skills"
 
                 className="
                 text-gray-400
@@ -147,7 +147,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="#education"
+                href="/#education"
 
                 className="
                 text-gray-400
@@ -163,7 +163,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="#projects"
+                href="/#projects"
 
                 className="
                 text-gray-400
@@ -179,7 +179,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="#contact"
+                href="/#contact"
 
                 className="
                 text-gray-400
@@ -253,7 +253,7 @@ const Footer = () => {
               {/* LINKEDIN */}
 
               <a
-                href="#"
+                href="https://www.linkedin.com/in/mahdi-hasan-web"
                 target="_blank"
 
                 className="
@@ -287,7 +287,7 @@ const Footer = () => {
               {/* FACEBOOK */}
 
               <a
-                href="#"
+                href="https://www.facebook.com/hasan.shardar.1"
                 target="_blank"
 
                 className="

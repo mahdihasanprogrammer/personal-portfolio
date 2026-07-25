@@ -37,11 +37,11 @@ const PortfolioLoader = () => {
 
       {/* LEFT GLOW */}
 
-      <div className="absolute -left-40 -top-40 h-[420px] w-[420px] rounded-full bg-blue-500/15 blur-[120px]" />
+      <div className="absolute -left-40 -top-40 h-105 w-105 rounded-full bg-blue-500/15 blur-[120px]" />
 
       {/* RIGHT GLOW */}
 
-      <div className="absolute -bottom-40 -right-40 h-[420px] w-[420px] rounded-full bg-purple-500/15 blur-[120px]" />
+      <div className="absolute -bottom-40 -right-40 h-105 w-105 rounded-full bg-purple-500/15 blur-[120px]" />
 
       <motion.div
 
@@ -51,7 +51,7 @@ const PortfolioLoader = () => {
 
         transition={{ duration: .45 }}
 
-        className="w-[360px] rounded-[32px] border border-white/10 bg-white/5 p-10 backdrop-blur-2xl"
+        className="w-90 rounded-8 border border-white/10 bg-white/5 p-10 backdrop-blur-2xl"
 
       >
 
@@ -89,7 +89,7 @@ const PortfolioLoader = () => {
 
         {/* Progress Bar */}
 
-        <div className="mt-10 h-[7px] w-full overflow-hidden rounded-full bg-white/10">
+        <div className="mt-10 h-1.75 w-full overflow-hidden rounded-full bg-white/10">
 
           <motion.div
 
@@ -97,7 +97,7 @@ const PortfolioLoader = () => {
 
             transition={{ ease: "linear" }}
 
-            className="relative h-full rounded-full bg-gradient-to-r from-sky-400 via-blue-500 to-purple-500"
+            className="relative h-full rounded-full bg-linear-to-r from-sky-400 via-blue-500 to-purple-500"
 
           >            {/* GLOW */}
 
