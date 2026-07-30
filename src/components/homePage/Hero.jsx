@@ -101,7 +101,8 @@ const Hero = () => {
             <motion.div className="flex flex-col sm:flex-row gap-5 mt-6">
               {/* SHOW RESUME */}
               <a
-                href="/resume"
+                href="https://drive.google.com/file/d/1rzQHGgPlG2R4zTsZvljMMPNuwFUMFkSM/view?usp=drivesdk"
+                target="_blank"
                 className="px-6 py-3 rounded-2xl glass hover:-translate-y-1 transition text-center font-medium text-slate-800 dark:text-white"
               >
                 Show Resume
@@ -109,8 +110,8 @@ const Hero = () => {
 
               {/* DOWNLOAD RESUME */}
               <a
-                href="/resume.pdf"
-                download
+                href="https://drive.google.com/uc?export=download&id=1rzQHGgPlG2R4zTsZvljMMPNuwFUMFkSM"
+                target="_blank"
                 className="btn-gradient px-6 py-3 rounded-2xl text-center font-medium"
               >
                 Download Resume
