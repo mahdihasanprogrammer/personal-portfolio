@@ -109,9 +109,9 @@ const Navbar = () => {
                 className="p-1 flex items-center justify-center cursor-pointer transition-transform duration-300 bg-transparent border-none outline-none"
               >
                 {theme === "dark" ? (
-                  <FaSun className="text-yellow-400 text-xl hover:text-yellow-300 hover:drop-shadow-[0_0_10px_rgba(250,204,21,0.7)] transition-all duration-300" />
+                  <FaSun className="text-yellow-400 text-base hover:text-yellow-300 hover:drop-shadow-[0_0_10px_rgba(250,204,21,0.7)] transition-all duration-300" />
                 ) : (
-                  <FaMoon className="text-slate-700 text-xl hover:text-indigo-600 hover:drop-shadow-[0_0_10px_rgba(79,70,229,0.6)] transition-all duration-300" />
+                  <FaMoon className="text-slate-700 text-base hover:text-indigo-600 hover:drop-shadow-[0_0_10px_rgba(79,70,229,0.6)] transition-all duration-300" />
                 )}
               </motion.button>
             )}

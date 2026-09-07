@@ -1,50 +1,5 @@
 export const projects = [
-  {
-    id: "shoppilot-ai",
-    title: "ShopPilot AI",
-    image: [
-      "https://i.ibb.co.com/Xk460mtp/Screenshot-2026-07-24-112216.png",
-      "https://i.ibb.co.com/MDBXLRNb/Screenshot-2026-07-24-105723.png",
-    ],
-    featured: true,
-    category: "Full Stack",
-    year: "2026",
-    shortDescription:
-      "An AI-powered full-stack e-commerce platform with personalized recommendations, AI chat assistant, and secure online payments.",
-
-    tech: [
-      "Next.js",
-      "TypeScript",
-      "Express.js",
-      "MongoDB",
-      "Better Auth",
-      "LangChain",
-      "Gemini AI",
-    ],
-
-    live: "https://shoppilot-web-two.vercel.app",
-
-    github: "https://github.com/mahdihasanprogrammer/ShopPilot_AI",
-
-    description:
-      "ShopPilot AI is an AI-powered full-stack e-commerce platform that transforms traditional online shopping into a conversational experience. Users can discover products through Gemini AI, receive personalized recommendations, generate AI-powered product summaries, securely complete purchases with Stripe, and manage orders through dedicated user and admin dashboards.",
-
-    challenges: [
-      "Integrated LangChain with Gemini AI to deliver personalized product recommendations.",
-      "Implemented real-time AI chat streaming using Server-Sent Events (SSE).",
-      "Built secure authentication across Next.js and Express.js using Better Auth.",
-      "Designed a scalable admin dashboard with analytics and order management.",
-    ],
-
-    futurePlans: [
-      "Add AI conversation history.",
-      "Implement wishlist and product review system.",
-      "Introduce inventory management with stock alerts.",
-      "Send automated email notifications for orders.",
-    ],
-  },
-
-  {
+    {
     id: "wisdom-vault",
 
     title: "WisdomVault",
@@ -103,58 +58,52 @@ export const projects = [
       "Allow collaborative lesson collections.",
     ],
   },
-
   {
-    id: "recipe-nest",
-
-    title: "RecipeNest",
-
+    id: "shoppilot-ai",
+    title: "ShopPilot",
     image: [
-      "https://i.ibb.co.com/SwbJRJmM/Screenshot-2026-07-24-155458.png",
-      "https://i.ibb.co.com/fYmpMKWT/Screenshot-2026-07-24-155518.png",
-      "https://i.ibb.co.com/pjjZHG3m/Screenshot-2026-07-24-160810.png",
-      "https://i.ibb.co.com/C5St239g/Screenshot-2026-07-24-160857.png",
-      "https://i.ibb.co.com/nMzFNQcd/Screenshot-2026-07-24-160921.png",
-      "https://i.ibb.co.com/GvMH1JWX/Screenshot-2026-07-24-161006.png",
-      "https://i.ibb.co.com/dHctQcr/Screenshot-2026-07-24-161124.png",
-      "https://i.ibb.co.com/spp8Xf5f/Screenshot-2026-07-24-161308.png",
-      "https://i.ibb.co.com/hJFHSF2t/Screenshot-2026-07-24-161335.png",
+      "https://i.ibb.co.com/Xk460mtp/Screenshot-2026-07-24-112216.png",
+      "https://i.ibb.co.com/MDBXLRNb/Screenshot-2026-07-24-105723.png",
+    ],
+    featured: true,
+    category: "Full Stack",
+    year: "2026",
+    shortDescription:
+      "An AI-powered full-stack e-commerce platform with personalized recommendations, AI chat assistant, and secure online payments.",
+
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "LangChain",
+      "Gemini AI",
     ],
 
-    featured: true,
+    live: "https://shoppilot-web-two.vercel.app",
 
-    category: "Full Stack",
-
-    year: "2026",
-
-    shortDescription:
-      "A modern recipe-sharing platform where users can discover, create, and manage recipes with a clean user experience.",
-
-    tech: ["Next.js", "TypeScript", "Express.js", "MongoDB", "Better Auth"],
-
-    live: "https://recipe-nest-client-mu.vercel.app",
-
-    github: "https://github.com/mahdihasanprogrammer/RecipeNest-Client",
+    github: "https://github.com/mahdihasanprogrammer/ShopPilot_AI",
 
     description:
-      "RecipeNest is a modern full-stack recipe sharing platform where users can securely authenticate, create recipes, browse community recipes, and manage their own content. The application focuses on clean UI, responsive design, and efficient recipe management.",
+      "ShopPilot AI is an AI-powered full-stack e-commerce platform that transforms traditional online shopping into a conversational experience. Users can discover products through Gemini AI, receive personalized recommendations, generate AI-powered product summaries, securely complete purchases with Stripe, and manage orders through dedicated user and admin dashboards.",
 
     challenges: [
-      "Developed scalable CRUD operations for recipe management.",
-      "Implemented secure authentication using Better Auth.",
-      "Maintained reusable TypeScript components throughout the project.",
-      "Ensured responsive layouts across all devices.",
+      "Integrated LangChain with Gemini AI to deliver personalized product recommendations.",
+      "Implemented real-time AI chat streaming using Server-Sent Events (SSE).",
+      "Built secure authentication across Next.js and Express.js using Better Auth.",
+      "Designed a scalable admin dashboard with analytics and order management.",
     ],
 
     futurePlans: [
-      "Introduce AI recipe recommendations.",
-      "Add ratings and review system.",
-      "Support recipe video uploads.",
-      "Build meal planning features.",
+      "Add AI conversation history.",
+      "Implement wishlist and product review system.",
+      "Introduce inventory management with stock alerts.",
+      "Send automated email notifications for orders.",
     ],
   },
 
-  {
+ {
     id: "study-nook",
 
     title: "StudyNook",
@@ -208,6 +157,58 @@ export const projects = [
       "Send booking confirmation emails.",
     ],
   },
+
+  {
+    id: "recipe-nest",
+
+    title: "RecipeNest",
+
+    image: [
+      "https://i.ibb.co.com/SwbJRJmM/Screenshot-2026-07-24-155458.png",
+      "https://i.ibb.co.com/fYmpMKWT/Screenshot-2026-07-24-155518.png",
+      "https://i.ibb.co.com/pjjZHG3m/Screenshot-2026-07-24-160810.png",
+      "https://i.ibb.co.com/C5St239g/Screenshot-2026-07-24-160857.png",
+      "https://i.ibb.co.com/nMzFNQcd/Screenshot-2026-07-24-160921.png",
+      "https://i.ibb.co.com/GvMH1JWX/Screenshot-2026-07-24-161006.png",
+      "https://i.ibb.co.com/dHctQcr/Screenshot-2026-07-24-161124.png",
+      "https://i.ibb.co.com/spp8Xf5f/Screenshot-2026-07-24-161308.png",
+      "https://i.ibb.co.com/hJFHSF2t/Screenshot-2026-07-24-161335.png",
+    ],
+
+    featured: true,
+
+    category: "Full Stack",
+
+    year: "2026",
+
+    shortDescription:
+      "A modern recipe-sharing platform where users can discover, create, and manage recipes with a clean user experience.",
+
+    tech: ["Next.js", "TypeScript", "Express.js", "MongoDB", "Better Auth"],
+
+    live: "https://recipe-nest-client-mu.vercel.app",
+
+    github: "https://github.com/mahdihasanprogrammer/RecipeNest-Client",
+
+    description:
+      "RecipeNest is a modern full-stack recipe sharing platform where users can securely authenticate, create recipes, browse community recipes, and manage their own content. The application focuses on clean UI, responsive design, and efficient recipe management.",
+
+    challenges: [
+      "Developed scalable CRUD operations for recipe management.",
+      "Implemented secure authentication using Better Auth.",
+      "Maintained reusable TypeScript components throughout the project.",
+      "Ensured responsive layouts across all devices.",
+    ],
+
+    futurePlans: [
+      "Introduce AI recipe recommendations.",
+      "Add ratings and review system.",
+      "Support recipe video uploads.",
+      "Build meal planning features.",
+    ],
+  },
+
+ 
   {
     id: "book-hive",
 
