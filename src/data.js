@@ -42,7 +42,7 @@ export const projects = [
       "https://github.com/mahdihasanprogrammer/Assignment-10-WisdomVault-Client",
 
     description:
-      "WisdomVault is a full-stack platform that allows users to create, organize, and share meaningful life lessons with the community. Users can publish public and private lessons, save favorites, like, comment, report content, and unlock premium features using Stripe. The platform also provides secure role-based dashboards for users and administrators.",
+      "WisdomVault is a full-stack platform that allows users to create, organize, and share meaningful life lessons with the community. Users can publish public and private lessons, save favorites, like, comment, report content, and unlock premium features using Stripe. The platform also provides secure role-based dashboards for users and administrators",
 
     challenges: [
       "Implemented secure role-based authentication using Better Auth.",
