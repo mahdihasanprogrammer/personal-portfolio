@@ -21,44 +21,4 @@ export const metadata = {
   description: "Full Stack Web Developer",
 };
 
-export default function RootLayout({ children }) {
-  return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
-      suppressHydrationWarning
-    >
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  var savedTheme = localStorage.getItem('portfolio-theme');
-                  var theme = savedTheme ? savedTheme : 'dark';
-                  if (theme === 'dark') {
-                    document.documentElement.classList.add('dark');
-                  } else {
-                    document.documentElement.classList.remove('dark');
-                  }
-                } catch (e) {}
-              })();
-            `,
-          }}
-        />
-      </head>
-      <body className="min-h-screen flex flex-col">
-        <ThemeProvider>
-          <Toaster position="top-center" richColors theme="dark" />
-          <LoaderProvider>
-            <main className="container mx-auto">
-              <Navbar />
-              {children}
-              <Footer />
-            </main>
-          </LoaderProvider>
-        </ThemeProvider>
-      </body>
-    </html>
-  );
-}
+export default
